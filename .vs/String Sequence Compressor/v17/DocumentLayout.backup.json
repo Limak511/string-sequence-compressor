@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kamil\\Desktop\\repos\\String Sequence Compressor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{091CDFA9-83D8-4961-BEE3-DEA8928C7705}|String Sequence Compressor\\String Sequence Compressor.csproj|c:\\users\\kamil\\desktop\\repos\\string sequence compressor\\string sequence compressor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{091CDFA9-83D8-4961-BEE3-DEA8928C7705}|String Sequence Compressor\\String Sequence Compressor.csproj|solutionrelative:string sequence compressor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamil\\Desktop\\repos\\String Sequence Compressor\\String Sequence Compressor\\Program.cs",
+              "RelativeDocumentMoniker": "String Sequence Compressor\\Program.cs",
+              "ToolTip": "C:\\Users\\kamil\\Desktop\\repos\\String Sequence Compressor\\String Sequence Compressor\\Program.cs",
+              "RelativeToolTip": "String Sequence Compressor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T18:14:16.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

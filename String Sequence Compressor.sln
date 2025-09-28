@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "String Sequence Compressor", "String Sequence Compressor\String Sequence Compressor.csproj", "{091CDFA9-83D8-4961-BEE3-DEA8928C7705}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{091CDFA9-83D8-4961-BEE3-DEA8928C7705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{091CDFA9-83D8-4961-BEE3-DEA8928C7705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{091CDFA9-83D8-4961-BEE3-DEA8928C7705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{091CDFA9-83D8-4961-BEE3-DEA8928C7705}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07D33882-3F06-4EE8-8B90-03930D80C720}
+	EndGlobalSection
+EndGlobal

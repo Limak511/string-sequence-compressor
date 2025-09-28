@@ -1,0 +1,28 @@
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.exe
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.deps.json
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.runtimeconfig.json
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.dll
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.pdb
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.AssemblyInfoInputs.cache
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.AssemblyInfo.cs
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.csproj.CoreCompileInputs.cache
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.dll
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\refint\String Sequence Compressor.dll
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.pdb
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.genruntimeconfig.cache
+C:\Users\Yung Szopen\source\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\ref\String Sequence Compressor.dll
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.exe
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.deps.json
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.runtimeconfig.json
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.dll
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\bin\Debug\net9.0\String Sequence Compressor.pdb
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.AssemblyInfoInputs.cache
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.AssemblyInfo.cs
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.csproj.CoreCompileInputs.cache
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.dll
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\refint\String Sequence Compressor.dll
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.pdb
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\String Sequence Compressor.genruntimeconfig.cache
+C:\Users\kamil\Desktop\repos\String Sequence Compressor\String Sequence Compressor\obj\Debug\net9.0\ref\String Sequence Compressor.dll
